@@ -18,7 +18,18 @@ docker compose up -d
 
 python elections/main.py
 
-## 5) Git
+## 5) Récupérer les données data.gouv
+
+python elections/fetch_data.py
+
+Fichiers créés dans le dossier `data/` :
+- `candidats-2026.csv`
+- `regions-france.csv`
+- `departements-france.csv`
+- `communes.csv`
+- `insee_communes.csv`
+
+## 6) Git
 
 git init
 git add .

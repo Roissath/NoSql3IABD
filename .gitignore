@@ -13,5 +13,10 @@ venv/
 # Jupyter
 .ipynb_checkpoints/
 
+# Données locales (volumineuses)
+data/*
+!data/.gitkeep
+!data/README.md
+
 # macOS
 .DS_Store
