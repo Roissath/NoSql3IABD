@@ -29,7 +29,16 @@ Fichiers créés dans le dossier `data/` :
 - `communes.csv`
 - `insee_communes.csv`
 
-## 6) Git
+## 6) Analyse et ETL (département 35)
+
+python elections/extract-transform.py
+
+Fichiers ETL générés dans `data/` :
+- `clean/candidats-2026-35.csv`
+- `clean/communes-35.csv`
+- `clean/insee_communes-35.csv`
+
+## 7) Git
 
 git init
 git add .

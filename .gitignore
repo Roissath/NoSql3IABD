@@ -18,5 +18,9 @@ data/*
 !data/.gitkeep
 !data/README.md
 
+# Sorties ETL locales
+clean/*
+!clean/.gitkeep
+
 # macOS
 .DS_Store

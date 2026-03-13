@@ -31,6 +31,8 @@ def main() -> None:
     print("Conversion INSEE .xls -> .csv")
     df = pd.read_excel(insee_xls, engine="xlrd")
     df.to_csv(insee_csv, index=False)
+    insee_xls.unlink(missing_ok=True)
+    print("Fichier intermédiaire supprimé: insee_raw.xls")
 
     print("Terminé ✅")
     print("Fichiers prêts dans:", DATA_DIR)
